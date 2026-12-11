@@ -1,0 +1,4 @@
+model,parameters_millions,precision,recall,mAP50,mAP50_95,inference_ms_per_image
+yolov8n,3.157,0.57224,0.50472,0.54729,0.40237,28.739
+yolo11n,2.624,0.57094,0.52909,0.53832,0.39725,31.257
+yolo26n,2.572,0.71147,0.49011,0.57356,0.42586,30.937

@@ -1,0 +1,37 @@
+{
+  "evaluation_note": "Independent COCO val2017 subset (128 images); all models COCO-pretrained, no retraining in this comparison",
+  "dataset": "Lightly COCO128 object detection, val2017 split",
+  "validation_images": 128,
+  "input_size": 416,
+  "device": "cpu",
+  "models": [
+    {
+      "model": "yolov8n",
+      "parameters_millions": 3.157,
+      "precision": 0.57224,
+      "recall": 0.50472,
+      "mAP50": 0.54729,
+      "mAP50_95": 0.40237,
+      "inference_ms_per_image": 28.739
+    },
+    {
+      "model": "yolo11n",
+      "parameters_millions": 2.624,
+      "precision": 0.57094,
+      "recall": 0.52909,
+      "mAP50": 0.53832,
+      "mAP50_95": 0.39725,
+      "inference_ms_per_image": 31.257
+    },
+    {
+      "model": "yolo26n",
+      "parameters_millions": 2.572,
+      "precision": 0.71147,
+      "recall": 0.49011,
+      "mAP50": 0.57356,
+      "mAP50_95": 0.42586,
+      "inference_ms_per_image": 30.937
+    }
+  ],
+  "best_by_map50_95": "yolo26n"
+}

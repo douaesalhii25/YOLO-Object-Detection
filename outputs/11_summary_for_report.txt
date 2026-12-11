@@ -1,0 +1,15 @@
+DEEP LEARNING FINAL PROJECT — OBJECT DETECTION
+Models: yolov8n.pt, yolo11n.pt, yolo26n.pt
+Dataset: Lightly COCO128, 128 images from COCO val2017 (different from train2017)
+Protocol: compare pretrained detectors without additional training.
+Image size: 416
+
+MEASURED RESULTS (DO NOT ALTER)
+yolov8n: mAP50-95=0.4024, mAP50=0.5473, precision=0.5722, recall=0.5047, inference=28.74 ms/image
+yolo11n: mAP50-95=0.3972, mAP50=0.5383, precision=0.5709, recall=0.5291, inference=31.26 ms/image
+yolo26n: mAP50-95=0.4259, mAP50=0.5736, precision=0.7115, recall=0.4901, inference=30.94 ms/image
+
+BEST BY mAP50-95: yolo26n
+LIMITATIONS: 128 validation images is a small sample; no model fine-tuning was performed;
+CPU inference time can vary by hardware and background applications.
+Do not claim that these results generalize to all COCO data.

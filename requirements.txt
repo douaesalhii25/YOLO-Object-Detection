@@ -1,0 +1,4 @@
+ultralytics>=8.4
+matplotlib>=3.8
+pillow>=10.0
+PyYAML>=6.0

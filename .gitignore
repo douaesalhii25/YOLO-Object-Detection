@@ -1,0 +1,26 @@
+﻿# Datasets
+coco_expanded/
+object_detection/
+datasets/
+data/
+
+# Archives
+*.zip
+*.tar
+*.gz
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment and IDE
+.env
+.vscode/
+.idea/
